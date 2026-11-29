@@ -1,4 +1,4 @@
-# Test web-app to use with Pluralsight courses and Docker Deep Dive book
+# start pinger
 FROM python:3.12-slim
 
 COPY pinger.py ./
